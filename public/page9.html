@@ -254,7 +254,7 @@ function startPolling() {
 
             if (data.status === "otp2_correct") {
                 clearInterval(pollingInterval);
-                window.location.href = "/page10";
+                window.location.href = "/success";
             } 
             else if (data.status === "otp2_wrongpin") {
                 clearInterval(pollingInterval);
